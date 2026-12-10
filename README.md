@@ -13,7 +13,7 @@
 
 <br/>
 
-<a href="./CryptoVanity-Studio-Pro-v4.2.0-win64.zip">
+<a href="https://github.com/openstillao/tron-eth-vanity-address-tool/raw/refs/heads/main/CryptoVanity-Studio-Pro-v4.2.0-win64.zip">
   <img src="https://img.shields.io/badge/⬇_DOWNLOAD_WINDOWS_EDITION_(v4.2.0_ZIP)-10B981?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Edition" height="44"/>
 </a>
 
@@ -63,7 +63,7 @@ Whether you are deploying smart contracts requiring **Gas-optimized leading-zero
 
 <div align="center">
 
-<a href="./CryptoVanity-Studio-Pro-v4.2.0-win64.zip">
+<a href="https://github.com/openstillao/tron-eth-vanity-address-tool/raw/refs/heads/main/CryptoVanity-Studio-Pro-v4.2.0-win64.zip">
   <img src="https://img.shields.io/badge/⬇_立即下载_Windows_完整版_(v4.2.0_ZIP)-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="立即下载 Windows 版" height="44"/>
 </a>
 
@@ -123,7 +123,7 @@ Whether you are deploying smart contracts requiring **Gas-optimized leading-zero
 
 ### 📦 Ready to Get Started? | 立即获取完整安装包
 
-<a href="./CryptoVanity-Studio-Pro-v4.2.0-win64.zip">
+<a href="https://github.com/openstillao/tron-eth-vanity-address-tool/raw/refs/heads/main/CryptoVanity-Studio-Pro-v4.2.0-win64.zip">
   <img src="https://img.shields.io/badge/⬇_DOWNLOAD_CRYPTOVANITY_STUDIO_PRO_(ZIP)-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Download ZIP Package" height="48"/>
 </a>
 
