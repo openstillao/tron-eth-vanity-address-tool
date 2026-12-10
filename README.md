@@ -129,6 +129,6 @@ Whether you are deploying smart contracts requiring **Gas-optimized leading-zero
 
 <br/><br/>
 
-<sub>Made with ⚡ for Web3 Builders & Security Researchers • Replace `your-username` in download URLs with your actual GitHub repository path.</sub>
+<sub>Made with ⚡ for Web3 Builders & Security Researchers</sub>
 
 </div>
